@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Movie Search Engine</h1>
+            <p>Find and explore your favorite movies</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search by title, year, or rating..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Search</button>
+            </div>
+            <div class="filter-options">
+                <select id="sortBy">
+                    <option value="rating-desc">Sort by Rating (High to Low)</option>
+                    <option value="rating-asc">Sort by Rating (Low to High)</option>
+                    <option value="year-desc">Sort by Year (Newest)</option>
+                    <option value="year-asc">Sort by Year (Oldest)</option>
+                    <option value="title">Sort by Title (A-Z)</option>
+                </select>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </div>
+
+        <div class="results-info">
+            <p id="resultCount">Showing 0 movies</p>
+        </div>
+
+        <div class="movies-grid" id="moviesGrid">
+            <!-- Movies will be displayed here -->
+        </div>
+
+        <div id="noResults" class="no-results" style="display: none;">
+            <p>No movies found. Try a different search!</p>
+        </div>
+    </div>
+
+    <script src="mockData.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
